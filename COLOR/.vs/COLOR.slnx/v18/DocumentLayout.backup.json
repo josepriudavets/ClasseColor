@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Riuda\\DAW-DAM\\PROGRAMACIO\\ClasseColor\\COLOR\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{93CEDA7A-D427-CA9A-6D74-2DF847E565E3}|COLOR\\COLOR.csproj|c:\\users\\riuda\\daw-dam\\programacio\\classecolor\\color\\color\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93CEDA7A-D427-CA9A-6D74-2DF847E565E3}|COLOR\\COLOR.csproj|solutionrelative:color\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Riuda\\DAW-DAM\\PROGRAMACIO\\ClasseColor\\COLOR\\COLOR\\Program.cs",
+              "RelativeDocumentMoniker": "COLOR\\Program.cs",
+              "ToolTip": "C:\\Users\\Riuda\\DAW-DAM\\PROGRAMACIO\\ClasseColor\\COLOR\\COLOR\\Program.cs",
+              "RelativeToolTip": "COLOR\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAPQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T11:48:11.336Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
