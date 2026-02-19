@@ -88,7 +88,11 @@ namespace DemoColor
         #endregion
 
         #region constructors
-
+        
+        //aquest es el default (buit)
+        public Color() : this(new int[] { 255, 255, 255 }, false, 256) { }
+        
+        //Complert
         public Color(int[] colors, bool transparencia, int profunditatColors)
         {
             _colors = new int[NOMBRE_CANALS];
@@ -129,8 +133,6 @@ namespace DemoColor
         public Color(bool transparencia) : this(new int[] { 255, 255, 255 }, transparencia, 256) { }
 
         public Color(int profunditat) : this(new int[] { profunditat - 1, profunditat - 1, profunditat - 1 }, false, profunditat) { }
-
-        public Color() : this(new int[] { 255, 255, 255 }, false, 256) { }
 
         public Color(int r, int g, int b, int a, bool transparencia, int profunditat)
             : this(new int[] { r, g, b, a }, transparencia, profunditat) { }
@@ -174,19 +176,19 @@ namespace DemoColor
             return _colors[index];
         }
 
-        public Color Inverteix()
-        {
-            int[] nousCanals = new int[NOMBRE_CANALS];
-            int max = _profunditatColor - 1;
-
-            for (int i = 0; i < 3; i++)
+            public Color Inverteix()
             {
-                nousCanals[i] = max - _colors[i];
-            }
-            nousCanals[3] = _colors[3];
+                int[] nousCanals = new int[NOMBRE_CANALS];
+                int max = _profunditatColor - 1;
 
-            return new Color(nousCanals, _transparencia, _profunditatColor);
-        }
+                for (int i = 0; i < 3; i++)
+                {
+                    nousCanals[i] = max - _colors[i];
+                }
+                nousCanals[3] = _colors[3];
+
+                return new Color(nousCanals, _transparencia, _profunditatColor);
+            }
 
         public Color A_EscalaDeGrisos()
         {
@@ -219,25 +221,12 @@ namespace DemoColor
 
         public override bool Equals(object obj)
         {
-            if (obj == null || !(obj is Color))
-                return false;
-
-            Color altre = (Color)obj;
-
-            if (altre._profunditatColor != this._profunditatColor) return false;
-
-            for (int i = 0; i < NOMBRE_CANALS; i++)
-            {
-                if (altre._colors[i] != this._colors[i])
-                    return false;
-            }
-
-            return true;
-        }
-
-        public override int GetHashCode()
-        {
-            return HashCode.Combine(_colors[0], _colors[1], _colors[2], _colors[3]);
+            return obj is Color altre &&
+                   this._profunditatColor == altre._profunditatColor &&
+                   this._colors[0] == altre._colors[0] &&
+                   this._colors[1] == altre._colors[1] &&
+                   this._colors[2] == altre._colors[2] &&
+                   this._colors[3] == altre._colors[3];
         }
 
         #endregion
